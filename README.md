@@ -135,22 +135,14 @@ python scripts/make_manifest_v2.py \
     --out data/manifest.json
 ```
 
-**4. Pseudo-GT quality check** (optional; flagged frames can be excluded with `--exclude-flagged`)
-
-```bash
-python scripts/gt_quality.py --manifest data/manifest.json --out data/processed/gt_quality
-```
-
 ## Training
 
 ```bash
 python train_multi.py --manifest data/manifest.json \
-    --damage-csv data/processed/1012/radar_damage.csv \
     --position final --min-delta 0.1 --train-stride 2 \
     --fill-holes 1 --seed 42 --exp-dir experiments/ours
 ```
 
-`radar_damage.csv` lists radar frames with packet loss and will be provided with the dataset.
 Baselines are trained with the same command and `--model`:
 
 | `--model` | Method |
