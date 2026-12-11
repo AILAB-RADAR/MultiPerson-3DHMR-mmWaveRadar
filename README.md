@@ -105,8 +105,6 @@ data/
 
 ## Preprocessing
 
-Steps 1 and 2 are shown for the `1107` session; run them the same way for `1012`.
-
 **1. Radar tensor, synchronization and pseudo-GT**
 
 ```bash
