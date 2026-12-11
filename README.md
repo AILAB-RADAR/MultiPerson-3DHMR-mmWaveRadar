@@ -2,7 +2,7 @@
 
 # Multi-Person 3D Human Mesh Reconstruction from mmWave Radar
 
-[![Python](https://img.shields.io/badge/Python-3.10-3776AB.svg?logo=python&logoColor=white)](#installation)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg?logo=python&logoColor=white)](#installation)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.11-EE4C2C.svg?logo=pytorch&logoColor=white)](#installation)
 
 <img src="assets/teaser.gif" width="100%">
@@ -31,7 +31,7 @@ The repository contains the full pipeline:
 
 ## Installation
 
-Tested on Ubuntu 22.04 with Python 3.10, PyTorch 2.11 and CUDA 12.8.
+Tested on Ubuntu 24.04 with PyTorch 2.11 and CUDA 12.8 (Python 3.13 for the main environment, 3.10 for Multi-HMR).
 
 ```bash
 git clone https://github.com/AILAB-RADAR/MultiPerson-3DHMR-mmWaveRadar.git
@@ -105,6 +105,8 @@ data/
 
 ## Preprocessing
 
+Steps 1 and 2 are shown for the `1107` session; run them the same way for `1012`.
+
 **1. Radar tensor, synchronization and pseudo-GT**
 
 ```bash
@@ -133,7 +135,7 @@ python scripts/make_manifest_v2.py \
     --out data/manifest.json
 ```
 
-**4. Pseudo-GT quality check** (frames to exclude from test scoring)
+**4. Pseudo-GT quality check** (optional; flagged frames can be excluded with `--exclude-flagged`)
 
 ```bash
 python scripts/gt_quality.py --manifest data/manifest.json --out data/processed/gt_quality
@@ -143,10 +145,12 @@ python scripts/gt_quality.py --manifest data/manifest.json --out data/processed/
 
 ```bash
 python train_multi.py --manifest data/manifest.json \
+    --damage-csv data/processed/1012/radar_damage.csv \
     --position final --min-delta 0.1 --train-stride 2 \
     --fill-holes 1 --seed 42 --exp-dir experiments/ours
 ```
 
+`radar_damage.csv` lists radar frames with packet loss and will be provided with the dataset.
 Baselines are trained with the same command and `--model`:
 
 | `--model` | Method |
@@ -185,7 +189,7 @@ python scripts/predict_video.py --exp experiments/ours --manifest data/manifest.
 ├── assets/           # README figure
 ├── configs/          # radar, grid, extrinsics, sessions
 ├── metadata/         # person IDs and heights
-├── preprocessing/    # raw data reader, signal chain, CFAR, sync
+├── preprocessing/    # raw data reader, signal chain, sync
 ├── dataset_code/     # datasets and coordinate frames
 ├── models/           # our model, RT-Mesh backbone, baselines, loss
 ├── scripts/          # pseudo-GT, evaluation, visualization
