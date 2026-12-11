@@ -1,0 +1,9 @@
+# Install PyTorch for your CUDA version first: https://pytorch.org
+torch>=2.1
+numpy
+scipy
+pyyaml
+matplotlib
+tqdm
+opencv-python-headless
+smplx

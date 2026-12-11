@@ -1,0 +1,38 @@
+# IWR6843ISK radar profile. Read from the mmWave Studio config next to the .bin when from_json is true.
+from_json: true
+
+manual:
+  start_freq_ghz: 60.0
+  freq_slope_mhz_per_us: 29.982
+  adc_start_time_us: 6.0
+  ramp_end_time_us: 60.0
+  num_adc_samples: 256
+  sample_rate_ksps: 10000
+  adc_bits: 16
+
+  num_tx: 3
+  num_rx: 4
+  tx_chirp_order: [0, 1, 2]
+  lvds_lanes: 2
+  iq_swap: 0
+  chan_interleave: 1
+
+  num_loops: 128
+  num_frames: 600
+  frame_periodicity_ms: 66.666665
+
+antenna_array:
+  wavelength_ref_ghz: 60.0
+  tx_positions_d:
+    0: [0, 0]
+    1: [2, 1]
+    2: [4, 0]
+  rx_positions_d:
+    0: [0, 0]
+    1: [1, 0]
+    2: [2, 0]
+    3: [3, 0]
+  tx_phase_offset_deg:
+    0: 0
+    1: 22
+    2: 83

@@ -1,0 +1,393 @@
+# 2026-11-04 / 11-07 captures (1-3 people). fold: 0 train, 1 val, 2 test.
+# people: anonymized IDs (metadata/people.csv), slot 0 = rightmost; split_x: zone borders (m).
+clips:
+  - name: hj1
+    split_x: []
+    people: [P2]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/hj1
+    rgb_dir: data/raw_rgb/1107/hj1
+  - name: hj2
+    split_x: []
+    people: [P2]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/hj2
+    rgb_dir: data/raw_rgb/1107/hj2
+  - name: hj3
+    split_x: []
+    people: [P2]
+    fold: 2
+    radar_session_dir: data/raw_radar/1107/hj3
+    rgb_dir: data/raw_rgb/1107/hj3
+  - name: hj4
+    split_x: []
+    people: [P2]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/hj4
+    rgb_dir: data/raw_rgb/1107/hj4
+  - name: hj5
+    split_x: []
+    people: [P2]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/hj5
+    rgb_dir: data/raw_rgb/1107/hj5
+  - name: hj6
+    split_x: []
+    people: [P2]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/hj6
+    rgb_dir: data/raw_rgb/1107/hj6
+  - name: hj7
+    split_x: []
+    people: [P2]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/hj7
+    rgb_dir: data/raw_rgb/1107/hj7
+  - name: hr1
+    split_x: []
+    people: [P3]
+    fold: 2
+    radar_session_dir: data/raw_radar/1107/hr1
+    rgb_dir: data/raw_rgb/1107/hr1
+  - name: hr2
+    split_x: []
+    people: [P3]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/hr2
+    rgb_dir: data/raw_rgb/1107/hr2
+  - name: hr3
+    split_x: []
+    people: [P3]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/hr3
+    rgb_dir: data/raw_rgb/1107/hr3
+  - name: hr4
+    split_x: []
+    people: [P3]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/hr4
+    rgb_dir: data/raw_rgb/1107/hr4
+  - name: hr5
+    split_x: []
+    people: [P3]
+    fold: 1
+    radar_session_dir: data/raw_radar/1107/hr5
+    rgb_dir: data/raw_rgb/1107/hr5
+  - name: hr6
+    split_x: []
+    people: [P3]
+    fold: 2
+    radar_session_dir: data/raw_radar/1107/hr6
+    rgb_dir: data/raw_rgb/1107/hr6
+  - name: hr7
+    split_x: []
+    people: [P3]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/hr7
+    rgb_dir: data/raw_rgb/1107/hr7
+  - name: sy1
+    split_x: []
+    people: [P1]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/sy1
+    rgb_dir: data/raw_rgb/1107/sy1
+  - name: syhr1
+    split_x: [0.0]
+    people: [P3, P1]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/syhr1
+    rgb_dir: data/raw_rgb/1107/syhr1
+  - name: syhr2
+    split_x: [0.0]
+    people: [P3, P1]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/syhr2
+    rgb_dir: data/raw_rgb/1107/syhr2
+  - name: syhr3
+    split_x: [0.0]
+    people: [P3, P1]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/syhr3
+    rgb_dir: data/raw_rgb/1107/syhr3
+  - name: syhr4
+    split_x: [0.0]
+    people: [P3, P1]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/syhr4
+    rgb_dir: data/raw_rgb/1107/syhr4
+  - name: syhr5
+    split_x: [0.0]
+    people: [P3, P1]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/syhr5
+    rgb_dir: data/raw_rgb/1107/syhr5
+  - name: syhr6
+    split_x: [0.0]
+    people: [P1, P3]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/syhr6
+    rgb_dir: data/raw_rgb/1107/syhr6
+  - name: syhr7
+    split_x: [0.0]
+    people: [P3, P1]
+    fold: 2
+    radar_session_dir: data/raw_radar/1107/syhr7
+    rgb_dir: data/raw_rgb/1107/syhr7
+  - name: syhr8
+    split_x: [0.0]
+    people: [P1, P3]
+    fold: 2
+    radar_session_dir: data/raw_radar/1107/syhr8
+    rgb_dir: data/raw_rgb/1107/syhr8
+  - name: syhr9
+    split_x: [0.0]
+    people: [P1, P3]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/syhr9
+    rgb_dir: data/raw_rgb/1107/syhr9
+  - name: syhr10
+    split_x: [0.0]
+    people: [P1, P3]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/syhr10
+    rgb_dir: data/raw_rgb/1107/syhr10
+  - name: syhr11
+    split_x: [0.0]
+    people: [P3, P1]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/syhr11
+    rgb_dir: data/raw_rgb/1107/syhr11
+  - name: syhr12
+    split_x: [0.0]
+    people: [P3, P1]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/syhr12
+    rgb_dir: data/raw_rgb/1107/syhr12
+  - name: syhr13
+    split_x: [0.0]
+    people: [P3, P1]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/syhr13
+    rgb_dir: data/raw_rgb/1107/syhr13
+  - name: sy2
+    split_x: []
+    people: [P1]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/sy2
+    rgb_dir: data/raw_rgb/1107/sy2
+  - name: sy3
+    split_x: []
+    people: [P1]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/sy3
+    rgb_dir: data/raw_rgb/1107/sy3
+  - name: sy4
+    split_x: []
+    people: [P1]
+    fold: 2
+    radar_session_dir: data/raw_radar/1107/sy4
+    rgb_dir: data/raw_rgb/1107/sy4
+  - name: sy5
+    split_x: []
+    people: [P1]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/sy5
+    rgb_dir: data/raw_rgb/1107/sy5
+  - name: sy6
+    split_x: []
+    people: [P1]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/sy6
+    rgb_dir: data/raw_rgb/1107/sy6
+  - name: sy7
+    split_x: []
+    people: [P1]
+    fold: 2
+    radar_session_dir: data/raw_radar/1107/sy7
+    rgb_dir: data/raw_rgb/1107/sy7
+  - name: su1
+    split_x: []
+    people: [P4]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/su1
+    rgb_dir: data/raw_rgb/1107/su1
+  - name: su2
+    split_x: []
+    people: [P4]
+    fold: 2
+    radar_session_dir: data/raw_radar/1107/su2
+    rgb_dir: data/raw_rgb/1107/su2
+  - name: su3
+    split_x: []
+    people: [P4]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/su3
+    rgb_dir: data/raw_rgb/1107/su3
+  - name: su4
+    split_x: []
+    people: [P4]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/su4
+    rgb_dir: data/raw_rgb/1107/su4
+  - name: su5
+    split_x: []
+    people: [P4]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/su5
+    rgb_dir: data/raw_rgb/1107/su5
+  - name: su6
+    split_x: []
+    people: [P4]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/su6
+    rgb_dir: data/raw_rgb/1107/su6
+  - name: su7
+    split_x: []
+    people: [P4]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/su7
+    rgb_dir: data/raw_rgb/1107/su7
+  - name: suhr1
+    split_x: [0.0]
+    people: [P3, P4]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/suhr1
+    rgb_dir: data/raw_rgb/1107/suhr1
+  - name: suhr2
+    split_x: [0.0]
+    people: [P4, P3]
+    fold: 2
+    radar_session_dir: data/raw_radar/1107/suhr2
+    rgb_dir: data/raw_rgb/1107/suhr2
+  - name: suhr3
+    split_x: [0.0]
+    people: [P3, P4]
+    fold: 2
+    radar_session_dir: data/raw_radar/1107/suhr3
+    rgb_dir: data/raw_rgb/1107/suhr3
+  - name: suhr4
+    split_x: [0.0]
+    people: [P4, P3]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/suhr4
+    rgb_dir: data/raw_rgb/1107/suhr4
+  - name: suhr5
+    split_x: [0.0]
+    people: [P3, P4]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/suhr5
+    rgb_dir: data/raw_rgb/1107/suhr5
+  - name: suhr6
+    split_x: [0.0]
+    people: [P4, P3]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/suhr6
+    rgb_dir: data/raw_rgb/1107/suhr6
+  - name: suhr7
+    split_x: [0.0]
+    people: [P3, P4]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/suhr7
+    rgb_dir: data/raw_rgb/1107/suhr7
+  - name: suhr8
+    split_x: [0.0]
+    people: [P4, P3]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/suhr8
+    rgb_dir: data/raw_rgb/1107/suhr8
+  - name: suhr9
+    split_x: [0.0]
+    people: [P3, P4]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/suhr9
+    rgb_dir: data/raw_rgb/1107/suhr9
+  - name: suhr10
+    split_x: [0.0]
+    people: [P3, P4]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/suhr10
+    rgb_dir: data/raw_rgb/1107/suhr10
+  - name: suhr11
+    split_x: [0.0]
+    people: [P3, P4]
+    fold: 1
+    radar_session_dir: data/raw_radar/1107/suhr11
+    rgb_dir: data/raw_rgb/1107/suhr11
+  - name: sysuhr1
+    split_x: [-0.8, 0.8]
+    people: [P4, P3, P1]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/sysuhr1
+    rgb_dir: data/raw_rgb/1107/sysuhr1
+  - name: sysuhr2
+    split_x: [-0.8, 0.8]
+    people: [P4, P3, P1]
+    fold: 2
+    radar_session_dir: data/raw_radar/1107/sysuhr2
+    rgb_dir: data/raw_rgb/1107/sysuhr2
+  - name: sysuhr3
+    split_x: [-0.8, 0.8]
+    people: [P1, P4, P3]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/sysuhr3
+    rgb_dir: data/raw_rgb/1107/sysuhr3
+  - name: sysuhr4
+    split_x: [-0.8, 0.8]
+    people: [P3, P1, P4]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/sysuhr4
+    rgb_dir: data/raw_rgb/1107/sysuhr4
+  - name: sysuhr5
+    split_x: [-0.8, 0.8]
+    people: [P4, P3, P1]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/sysuhr5
+    rgb_dir: data/raw_rgb/1107/sysuhr5
+  - name: sysuhr6
+    split_x: [-0.8, 0.8]
+    people: [P1, P4, P3]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/sysuhr6
+    rgb_dir: data/raw_rgb/1107/sysuhr6
+  - name: sysuhr7
+    split_x: [-0.8, 0.8]
+    people: [P3, P1, P4]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/sysuhr7
+    rgb_dir: data/raw_rgb/1107/sysuhr7
+  - name: sysuhr8
+    split_x: [-0.8, 0.8]
+    people: [P1, P4, P3]
+    fold: 1
+    radar_session_dir: data/raw_radar/1107/sysuhr8
+    rgb_dir: data/raw_rgb/1107/sysuhr8
+  - name: sysuhr9
+    split_x: [-0.8, 0.8]
+    people: [P3, P1, P4]
+    fold: 2
+    radar_session_dir: data/raw_radar/1107/sysuhr9
+    rgb_dir: data/raw_rgb/1107/sysuhr9
+  - name: sysuhr10
+    split_x: [-0.8, 0.8]
+    people: [P4, P3, P1]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/sysuhr10
+    rgb_dir: data/raw_rgb/1107/sysuhr10
+  - name: sysuhr11
+    split_x: [-0.8, 0.8]
+    people: [P1, P4, P3]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/sysuhr11
+    rgb_dir: data/raw_rgb/1107/sysuhr11
+  - name: sysuhr12
+    split_x: [-0.8, 0.8]
+    people: [P3, P1, P4]
+    fold: 0
+    radar_session_dir: data/raw_radar/1107/sysuhr12
+    rgb_dir: data/raw_rgb/1107/sysuhr12
+  - name: sysuhr13
+    split_x: [-0.8, 0.8]
+    people: [P4, P3, P1]
+    fold: 2
+    radar_session_dir: data/raw_radar/1107/sysuhr13
+    rgb_dir: data/raw_rgb/1107/sysuhr13

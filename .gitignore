@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv*/
+
+# data, external code and models (see README)
+/data
+/third_party/
+/body_models/
+
+# outputs
+/experiments/
+/vis/
+*.pth
+*.npz
+*.npy
+*.bin
+*.mp4
+*.gif
+!/assets/*.gif

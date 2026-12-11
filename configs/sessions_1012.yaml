@@ -1,0 +1,285 @@
+# 2026-10-12 capture (2 people). fold: 0 train, 1 val, 2 test, 3 unused.
+clips:
+  - name: c1-1
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c1-1
+    rgb_dir: data/raw_rgb/1012/c1-1
+  - name: c1-2
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c1-2
+    rgb_dir: data/raw_rgb/1012/c1-2
+  - name: c1-3
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c1-3
+    rgb_dir: data/raw_rgb/1012/c1-3
+  - name: c1-4
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c1-4
+    rgb_dir: data/raw_rgb/1012/c1-4
+  - name: c1-5
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c1-5
+    rgb_dir: data/raw_rgb/1012/c1-5
+  - name: c2-1
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c2-1
+    rgb_dir: data/raw_rgb/1012/c2-1
+  - name: c2-10
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c2-10
+    rgb_dir: data/raw_rgb/1012/c2-10
+  - name: c2-2
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c2-2
+    rgb_dir: data/raw_rgb/1012/c2-2
+  - name: c2-3
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c2-3
+    rgb_dir: data/raw_rgb/1012/c2-3
+  - name: c2-4
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c2-4
+    rgb_dir: data/raw_rgb/1012/c2-4
+  - name: c2-5
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c2-5
+    rgb_dir: data/raw_rgb/1012/c2-5
+  - name: c2-6
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c2-6
+    rgb_dir: data/raw_rgb/1012/c2-6
+  - name: c2-7
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c2-7
+    rgb_dir: data/raw_rgb/1012/c2-7
+  - name: c2-8
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c2-8
+    rgb_dir: data/raw_rgb/1012/c2-8
+  - name: c2-9
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c2-9
+    rgb_dir: data/raw_rgb/1012/c2-9
+  - name: c3-1
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c3-1
+    rgb_dir: data/raw_rgb/1012/c3-1
+  - name: c3-2
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c3-2
+    rgb_dir: data/raw_rgb/1012/c3-2
+  - name: c3-3
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c3-3
+    rgb_dir: data/raw_rgb/1012/c3-3
+  - name: c3-4
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c3-4
+    rgb_dir: data/raw_rgb/1012/c3-4
+  - name: c3-5
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c3-5
+    rgb_dir: data/raw_rgb/1012/c3-5
+  - name: c3-6
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c3-6
+    rgb_dir: data/raw_rgb/1012/c3-6
+  - name: c4-1
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c4-1
+    rgb_dir: data/raw_rgb/1012/c4-1
+  - name: c4-2
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c4-2
+    rgb_dir: data/raw_rgb/1012/c4-2
+  - name: c4-3
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c4-3
+    rgb_dir: data/raw_rgb/1012/c4-3
+  - name: c4-4
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/c4-4
+    rgb_dir: data/raw_rgb/1012/c4-4
+  - name: empty
+    fold: 3
+    radar_session_dir: data/raw_radar/1012/empty
+  - name: marks
+    fold: 3
+    radar_session_dir: data/raw_radar/1012/marks
+    rgb_dir: data/raw_rgb/1012/marks
+    walk_out: true
+  - name: newc1-1
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/newc1-1
+    rgb_dir: data/raw_rgb/1012/newc1-1
+  - name: newc1-2
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/newc1-2
+    rgb_dir: data/raw_rgb/1012/newc1-2
+  - name: newc1-3
+    fold: 1
+    radar_session_dir: data/raw_radar/1012/newc1-3
+    rgb_dir: data/raw_rgb/1012/newc1-3
+    sync_lag_s: 0.76
+  - name: newc1-4
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/newc1-4
+    rgb_dir: data/raw_rgb/1012/newc1-4
+  - name: newc1-5
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/newc1-5
+    rgb_dir: data/raw_rgb/1012/newc1-5
+  - name: newc2-1
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/newc2-1
+    rgb_dir: data/raw_rgb/1012/newc2-1
+  - name: newc2-10
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/newc2-10
+    rgb_dir: data/raw_rgb/1012/newc2-10
+  - name: newc2-2
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/newc2-2
+    rgb_dir: data/raw_rgb/1012/newc2-2
+  - name: newc2-3
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/newc2-3
+    rgb_dir: data/raw_rgb/1012/newc2-3
+  - name: newc2-4
+    fold: 1
+    radar_session_dir: data/raw_radar/1012/newc2-4
+    rgb_dir: data/raw_rgb/1012/newc2-4
+  - name: newc2-5
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/newc2-5
+    rgb_dir: data/raw_rgb/1012/newc2-5
+  - name: newc2-6
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/newc2-6
+    rgb_dir: data/raw_rgb/1012/newc2-6
+  - name: newc2-7
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/newc2-7
+    rgb_dir: data/raw_rgb/1012/newc2-7
+    sync_lag_s: 0.76
+  - name: newc2-8
+    fold: 1
+    radar_session_dir: data/raw_radar/1012/newc2-8
+    rgb_dir: data/raw_rgb/1012/newc2-8
+  - name: newc2-9
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/newc2-9
+    rgb_dir: data/raw_rgb/1012/newc2-9
+  - name: newc3-1
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/newc3-1
+    rgb_dir: data/raw_rgb/1012/newc3-1
+  - name: newc3-2
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/newc3-2
+    rgb_dir: data/raw_rgb/1012/newc3-2
+  - name: newc3-3
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/newc3-3
+    rgb_dir: data/raw_rgb/1012/newc3-3
+  - name: newc3-4
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/newc3-4
+    rgb_dir: data/raw_rgb/1012/newc3-4
+  - name: newc3-5
+    fold: 1
+    radar_session_dir: data/raw_radar/1012/newc3-5
+    rgb_dir: data/raw_rgb/1012/newc3-5
+  - name: newc3-6
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/newc3-6
+    rgb_dir: data/raw_rgb/1012/newc3-6
+  - name: newc4-1
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/newc4-1
+    rgb_dir: data/raw_rgb/1012/newc4-1
+  - name: newc4-2
+    fold: 1
+    radar_session_dir: data/raw_radar/1012/newc4-2
+    rgb_dir: data/raw_rgb/1012/newc4-2
+  - name: newc4-3
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/newc4-3
+    rgb_dir: data/raw_rgb/1012/newc4-3
+  - name: newc4-4
+    fold: 0
+    radar_session_dir: data/raw_radar/1012/newc4-4
+    rgb_dir: data/raw_rgb/1012/newc4-4
+  - name: testc1-1
+    fold: 2
+    radar_session_dir: data/raw_radar/1012/testc1-1
+    rgb_dir: data/raw_rgb/1012/testc1-1
+  - name: testc1-2
+    fold: 2
+    radar_session_dir: data/raw_radar/1012/testc1-2
+    rgb_dir: data/raw_rgb/1012/testc1-2
+  - name: testc1-3
+    fold: 2
+    radar_session_dir: data/raw_radar/1012/testc1-3
+    rgb_dir: data/raw_rgb/1012/testc1-3
+  - name: testc1-4
+    fold: 2
+    radar_session_dir: data/raw_radar/1012/testc1-4
+    rgb_dir: data/raw_rgb/1012/testc1-4
+  - name: testc1-5
+    fold: 2
+    radar_session_dir: data/raw_radar/1012/testc1-5
+    rgb_dir: data/raw_rgb/1012/testc1-5
+  - name: testc2-1
+    fold: 2
+    radar_session_dir: data/raw_radar/1012/testc2-1
+    rgb_dir: data/raw_rgb/1012/testc2-1
+  - name: testc2-2
+    fold: 2
+    radar_session_dir: data/raw_radar/1012/testc2-2
+    rgb_dir: data/raw_rgb/1012/testc2-2
+    sync_lag_s: 0.76
+  - name: testc2-3
+    fold: 2
+    radar_session_dir: data/raw_radar/1012/testc2-3
+    rgb_dir: data/raw_rgb/1012/testc2-3
+  - name: testc2-4
+    fold: 2
+    radar_session_dir: data/raw_radar/1012/testc2-4
+    rgb_dir: data/raw_rgb/1012/testc2-4
+  - name: testc2-5
+    fold: 2
+    radar_session_dir: data/raw_radar/1012/testc2-5
+    rgb_dir: data/raw_rgb/1012/testc2-5
+  - name: testc3-1
+    fold: 2
+    radar_session_dir: data/raw_radar/1012/testc3-1
+    rgb_dir: data/raw_rgb/1012/testc3-1
+  - name: testc4-1
+    fold: 2
+    radar_session_dir: data/raw_radar/1012/testc4-1
+    rgb_dir: data/raw_rgb/1012/testc4-1
+  - name: testc4-2
+    fold: 2
+    radar_session_dir: data/raw_radar/1012/testc4-2
+    rgb_dir: data/raw_rgb/1012/testc4-2
+  - name: testc4-3
+    fold: 2
+    radar_session_dir: data/raw_radar/1012/testc4-3
+    rgb_dir: data/raw_rgb/1012/testc4-3
+  - name: testc4-4
+    fold: 2
+    radar_session_dir: data/raw_radar/1012/testc4-4
+    rgb_dir: data/raw_rgb/1012/testc4-4
+  - name: testc5-1
+    fold: 2
+    radar_session_dir: data/raw_radar/1012/testc5-1
+    rgb_dir: data/raw_rgb/1012/testc5-1
+  - name: testc5-2
+    fold: 2
+    radar_session_dir: data/raw_radar/1012/testc5-2
+    rgb_dir: data/raw_rgb/1012/testc5-2
+  - name: testc5-3
+    fold: 2
+    radar_session_dir: data/raw_radar/1012/testc5-3
+    rgb_dir: data/raw_rgb/1012/testc5-3

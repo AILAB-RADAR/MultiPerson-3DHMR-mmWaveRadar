@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<configuration>
+	<apiname_channel_cfg>
+		<param name="rx0En" value="1" />
+		<param name="tx0En" value="1" />
+		<param name="rx1En" value="1" />
+		<param name="cascadeMode" value="0" />
+		<param name="rx2En" value="1" />
+		<param name="tx2En" value="1" />
+		<param name="rx3En" value="1" />
+		<param name="tx1En" value="1" />
+	</apiname_channel_cfg>
+	<apiname_adc_cfg>
+		<param name="bitsVal" value="2" />
+		<param name="formatVal" value="1" />
+		<param name="IQSwap" value="0" />
+	</apiname_adc_cfg>
+	<apiname_lp_cfg>
+		<param name="lpAdcMode" value="0" />
+	</apiname_lp_cfg>
+	<apiname_freqlimit_cfg>
+		<param name="freqLimitLow" value="60" />
+		<param name="freqLimitHigh" value="64" />
+	</apiname_freqlimit_cfg>
+	<apiname_rfldobypass_cfg>
+		<param name="RFLdoByPass" value="0" />
+	</apiname_rfldobypass_cfg>
+	<apiname_radarmisccontrol_cfg>
+		<param name="PerChirpPhaseShiftEna" value="0" />
+	</apiname_radarmisccontrol_cfg>
+	<apiname_calmonfreqtxpowlimit_cfg>
+		<param name="freqLimitLowTx1" value="60" />
+		<param name="freqLimitHighTx2" value="64" />
+		<param name="freqLimitLowTx2" value="60" />
+		<param name="freqLimitLowTx0" value="60" />
+		<param name="tx0PowerBackoff" value="0" />
+		<param name="freqLimitHighTx0" value="64" />
+		<param name="tx2PowerBackoff" value="0" />
+		<param name="tx1PowerBackoff" value="0" />
+		<param name="freqLimitHighTx1" value="64" />
+	</apiname_calmonfreqtxpowlimit_cfg>
+	<apiname_datapath_cfg>
+		<param name="dataPathCfgPath" value="1" />
+		<param name="dataCfgFmt1" value="0" />
+		<param name="pkt0VChannelNo" value="0" />
+		<param name="pkt1VChannelNo" value="0" />
+		<param name="dataCfgFmt0" value="0" />
+	</apiname_datapath_cfg>
+	<apiname_clock_cfg>
+		<param name="dataRate" value="1" />
+		<param name="laneClock" value="1" />
+	</apiname_clock_cfg>
+	<apiname_lvdslane_cfg>
+		<param name="lvdsMsbFirst" value="1" />
+		<param name="lane4En" value="0" />
+		<param name="lane2En" value="1" />
+		<param name="lane3En" value="0" />
+		<param name="lane1En" value="1" />
+		<param name="lvdsPacketEndPulse" value="0" />
+		<param name="laneFormat" value="0" />
+		<param name="lvdsCrcEn" value="0" />
+	</apiname_lvdslane_cfg>
+	<apiname_csi2lane_cfg>
+		<param name="clockPol" value="0" />
+		<param name="lane2Pos" value="4" />
+		<param name="lane1Pos" value="2" />
+		<param name="lane0Pos" value="1" />
+		<param name="lane0Pol" value="0" />
+		<param name="lane1Pol" value="0" />
+		<param name="lane2Pol" value="0" />
+		<param name="lane3Pos" value="5" />
+		<param name="lane3Pol" value="0" />
+		<param name="clockPos" value="3" />
+	</apiname_csi2lane_cfg>
+	<apiname_testpatterngen_cfg>
+		<param name="testPatternPktSize" value="0" />
+		<param name="testPatternRx2QCFGStartOffset" value="0" />
+		<param name="testPatternRx0ICFGStartOffset" value="0" />
+		<param name="numTestPatternPkts" value="0" />
+		<param name="testPatternGenTime" value="0" />
+		<param name="testPatternRx1QCFGStartOffset" value="0" />
+		<param name="testPatternRx2QCFGVal" value="0" />
+		<param name="testPatternGenCtl" value="0" />
+		<param name="testPatternRx3QCFGStartOffset" value="0" />
+		<param name="testPatternRx0QCFGVal" value="0" />
+		<param name="testPatternRx3QCFGVal" value="0" />
+		<param name="testPatternRx1QCFGVal" value="0" />
+		<param name="testPatternRx2ICFGVal" value="0" />
+		<param name="testPatternRx0QCFGStartOffset" value="0" />
+		<param name="testPatternRx1ICFGStartOffset" value="0" />
+		<param name="testPatternRx3ICFGStartOffset" value="0" />
+		<param name="testPatternRx0ICFGVal" value="0" />
+		<param name="testPatternRx3ICFGVal" value="0" />
+		<param name="testPatternRx2ICFGStartOffset" value="0" />
+		<param name="testPatternRx1ICFGVal" value="0" />
+	</apiname_testpatterngen_cfg>
+	<apiname_testsource_cfg>
+		<param name="obj1AntPosRx3X" value="1" />
+		<param name="obj1AntPosRx1X" value="0" />
+		<param name="obj2Sig" value="-95" />
+		<param name="obj1VelY" value="0" />
+		<param name="obj2VelZ" value="0" />
+		<param name="obj1BMaxX" value="327" />
+		<param name="obj1PosY" value="3" />
+		<param name="obj2PosZ" value="0" />
+		<param name="obj1BMaxZ" value="327" />
+		<param name="obj2PosY" value="327" />
+		<param name="obj1BMaxY" value="327" />
+		<param name="obj1AntPosRx4Z" value="0" />
+		<param name="obj1AntPosRx2Z" value="0" />
+		<param name="obj1AntPosRx3Z" value="0" />
+		<param name="obj1AntPosRx1Z" value="0" />
+		<param name="obj1VelX" value="0" />
+		<param name="obj1PosX" value="4" />
+		<param name="obj2BMaxZ" value="327" />
+		<param name="obj2BMaxX" value="327" />
+		<param name="obj2BMaxY" value="327" />
+		<param name="obj2BMinZ" value="-327" />
+		<param name="obj1BMinZ" value="-327.6" />
+		<param name="obj1BMinX" value="-327.6" />
+		<param name="obj1BMinY" value="0" />
+		<param name="obj1AntPosTx2X" value="0" />
+		<param name="obj1AntPosTx3X" value="0" />
+		<param name="obj1Sig" value="-2.5" />
+		<param name="obj1AntPosTx1X" value="0" />
+		<param name="obj1VelZ" value="0" />
+		<param name="obj2VelX" value="0" />
+		<param name="obj1PosZ" value="0" />
+		<param name="obj2BMinX" value="-327" />
+		<param name="obj2BMinY" value="0" />
+		<param name="obj2PosX" value="327" />
+		<param name="obj1AntPosTx2Z" value="0" />
+		<param name="obj1AntPosTx3Z" value="0" />
+		<param name="obj2VelY" value="0" />
+		<param name="obj1AntPosTx1Z" value="0" />
+		<param name="obj1AntPosRx4X" value="1.5" />
+		<param name="obj1AntPosRx2X" value="0.5" />
+	</apiname_testsource_cfg>
+	<apiname_profile_cfg>
+		<param name="tx1OutPowerBackoffCode" value="0" />
+		<param name="rfGainTarget" value="0" />
+		<param name="rampEndTime" value="60" />
+		<param name="txStartTime" value="0" />
+		<param name="adcStartTimeConst" value="6" />
+		<param name="hpfCornerFreq1" value="0" />
+		<param name="freqSlopeConst" value="29.982" />
+		<param name="numAdcSamples" value="256" />
+		<param name="rxGain" value="30" />
+		<param name="tx2OutPowerBackoffCode" value="0" />
+		<param name="pprofileId" value="0" />
+		<param name="tx3OutPowerBackoffCode" value="0" />
+		<param name="hpfCornerFreq2" value="0" />
+		<param name="tx1PhaseShifter" value="0" />
+		<param name="tx2PhaseShifter" value="0" />
+		<param name="startFreqConst" value="60.0000000044704" />
+		<param name="retainRxCalLUT" value="0" />
+		<param name="vcoSelect" value="1" />
+		<param name="idleTimeConst" value="100" />
+		<param name="tx3PhaseShifter" value="0" />
+		<param name="digOutSampleRate" value="10000" />
+		<param name="forceVCOSelect" value="0" />
+		<param name="retainTxCalLUT" value="0" />
+	</apiname_profile_cfg>
+	<apiname_chirp_cfg>
+		<param name="startFreqVar" value="0" />
+		<param name="cprofileId" value="0" />
+		<param name="tx2Enable" value="0" />
+		<param name="tx3Enable" value="1" />
+		<param name="idleTimeVar" value="0" />
+		<param name="tx1Enable" value="0" />
+		<param name="freqSlopeVar" value="0" />
+		<param name="adcStartTimeVar" value="0" />
+		<param name="chirpEndIdx" value="2" />
+		<param name="chirpStartIdx" value="2" />
+	</apiname_chirp_cfg>
+	<apiname_frame_cfg>
+		<param name="frameCount" value="143" />
+		<param name="triggerSelect" value="0" />
+		<param name="triggerDelay" value="0" />
+		<param name="testSourceEn" value="0" />
+		<param name="loopCount" value="128" />
+		<param name="fchirpStartIdx" value="0" />
+		<param name="periodicity" value="70" />
+		<param name="fchirpEndIdx" value="2" />
+	</apiname_frame_cfg>
+	<apiname_advanceframe_cfg>
+		<param name="numOfSubFrames" value="1" />
+		<param name="sb3noOfAdcSamples" value="1" />
+		<param name="sb4subFramePeriod" value="40" />
+		<param name="sb1forceProfileIdx" value="0" />
+		<param name="sb2brustPeriodicity" value="40" />
+		<param name="sb1numOfBrust" value="1" />
+		<param name="sb2numOfLoops" value="128" />
+		<param name="sb4numOfLoops" value="128" />
+		<param name="loopBackCfg" value="0" />
+		<param name="sb4numOfBrust" value="1" />
+		<param name="sb1subFramePeriod" value="40" />
+		<param name="numOfFrames" value="0" />
+		<param name="sb3numOfBrustLoops" value="1" />
+		<param name="sb3chirpStartIdxOffset" value="0" />
+		<param name="sb2chirpStartIdx" value="0" />
+		<param name="sb3brustPeriodicity" value="40" />
+		<param name="sb2noOfAdcSamples" value="1" />
+		<param name="sb4noOfAdcSamples" value="1" />
+		<param name="sb1numOfChirps" value="1" />
+		<param name="sb4chirpStartIdx" value="0" />
+		<param name="sb4brustPeriodicity" value="40" />
+		<param name="sb1chirpStartIdxOffset" value="0" />
+		<param name="sb2chirpStartIdxOffset" value="0" />
+		<param name="hardwareTrigger" value="0" />
+		<param name="sb3numOfBrust" value="1" />
+		<param name="sb3subFramePeriod" value="40" />
+		<param name="sb3chirpStartIdx" value="0" />
+		<param name="sb4numOfBrustLoops" value="1" />
+		<param name="sb1numOfBrustLoops" value="1" />
+		<param name="sb4forceProfileIdx" value="0" />
+		<param name="sb2subFramePeriod" value="40" />
+		<param name="sb1brustPeriodicity" value="40" />
+		<param name="sb3numOfLoops" value="128" />
+		<param name="sb3numOfChirps" value="1" />
+		<param name="sb1chirpStartIdx" value="0" />
+		<param name="frameTriggerDelay" value="0" />
+		<param name="sb2numOfChirps" value="1" />
+		<param name="sb2numOfBrust" value="1" />
+		<param name="sb2forceProfileIdx" value="0" />
+		<param name="softwareTrigger" value="1" />
+		<param name="testSourceEn" value="0" />
+		<param name="forceProfileEna" value="0" />
+		<param name="sb4chirpStartIdxOffset" value="0" />
+		<param name="loopBackCfgSubFrameID" value="3" />
+		<param name="sb1noOfAdcSamples" value="1" />
+		<param name="sb4numOfChirps" value="1" />
+		<param name="sb3forceProfileIdx" value="0" />
+		<param name="sb1numOfLoops" value="128" />
+		<param name="sb2numOfBrustLoops" value="1" />
+	</apiname_advanceframe_cfg>
+	<apiname_loopbackburst_cfg>
+		<param name="digCorrRxGainPhase" value="0" />
+		<param name="iflLoopBackMag" value="2" />
+		<param name="rfGainTarget" value="0" />
+		<param name="psTx1LoopBackFreq" value="0" />
+		<param name="tx2En" value="0" />
+		<param name="digitalCorrDisable" value="0" />
+		<param name="tx2BackOff" value="0" />
+		<param name="bpmTx2Off" value="0" />
+		<param name="loopBackSelect" value="0" />
+		<param name="baseProfileIndex" value="0" />
+		<param name="psTx0LoopBackFreq" value="0" />
+		<param name="bpmTx1On" value="0" />
+		<param name="paLoopBackFreq" value="2" />
+		<param name="bpmTx2On" value="0" />
+		<param name="tx0En" value="0" />
+		<param name="tx1En" value="0" />
+		<param name="freqConst" value="60.0000000044704" />
+		<param name="busrtIndex" value="0" />
+		<param name="tx1BackOff" value="0" />
+		<param name="ps1PGAGainIndex" value="23" />
+		<param name="tx0BackOff" value="0" />
+		<param name="rxGain" value="30" />
+		<param name="ps2PGAGainIndex" value="23" />
+		<param name="ifLoopBackFreq" value="0" />
+		<param name="bpmTx0Off" value="0" />
+		<param name="slopeConst" value="0" />
+		<param name="bpmTx1Off" value="0" />
+		<param name="bpmTx0On" value="0" />
+	</apiname_loopbackburst_cfg>
+</configuration>

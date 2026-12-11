@@ -1,0 +1,23 @@
+# Separate environment for Multi-HMR (pseudo-GT meshes from RGB-D).
+# Versions follow naver/multi-hmr; numpy<1.24 is required by chumpy.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128
+numpy==1.23.5
+pillow
+opencv-python-headless
+scipy
+matplotlib
+einops==0.6.1
+roma==1.6.1
+smplx==0.1.28
+chumpy==0.70
+trimesh==3.22.3
+pyrender==0.1.45
+pyglet==1.5.24
+PyOpenGL==3.1.0
+safetensors
+requests
+PyYAML
+tqdm
+ipdb             # imported by Multi-HMR demo.py
+anny             # imported by Multi-HMR demo.py (multi_hmr_anny)

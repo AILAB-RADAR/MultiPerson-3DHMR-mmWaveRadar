@@ -1,0 +1,13 @@
+# Radar tensor (RT) Cartesian grid.
+grid:
+  shape: [121, 111, 34]
+  bounds:
+    x: [-3.236, 3.236]
+    y: [2.0, 7.9327]
+    z: [-0.917, 0.863]
+
+compression:
+  enabled: true
+  mode: nonzero
+  threshold_k: 1.5
+  min_value: 0.0
